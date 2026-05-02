@@ -1,16 +1,18 @@
-## Hi there 👋
+Hi, I'm Areesha 👋
+CS student at DUET, currently in my 2nd year. 
 
-<!--
-**AreeshaPervaiz/AreeshaPervaiz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+What I'm focused on
+Diving into AI and ML, starting with the concepts, working toward real applications.
+Building a foundation in data science alongside my CS coursework.
 
-Here are some ideas to get you started:
+Tech I use
+Java 
+Python
+MongoDB
+SQL
+A little bit of everything else as needed
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Where I'm headed
+I want to work in the AI and data science space. Still early in the journey, but working on it consistently.
+
+📍 Karachi, Pakistan  |  📧 areesha.r006@gmail.com
